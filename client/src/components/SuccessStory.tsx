@@ -54,12 +54,12 @@ export default function SuccessStory() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            How Sakura Activated Her{' '}
+            How Sakura Turned Her{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-              Long-Tail Fans
+              Fans Into Revenue
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">From zero engagement to $3,240/month in 30 days</p>
+          <p className="text-gray-400 text-lg">Real creator. Real earnings. Real fan engagement.</p>
         </motion.div>
 
         {/* Dashboard */}
@@ -83,11 +83,11 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-pink-400 text-sm font-mono uppercase tracking-wider mb-2">New Monthly Revenue</p>
+              <p className="text-pink-400 text-sm font-mono uppercase tracking-wider mb-2">Monthly Revenue</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-pink-500 mb-4">$3,240</h3>
               <div className="flex items-center gap-2 text-green-400 text-sm">
                 <TrendingUp className="w-4 h-4" />
-                <span>+18.7% growth rate</span>
+                <span>Passive income from fans</span>
               </div>
             </div>
           </motion.div>
@@ -105,9 +105,9 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-purple-400 text-sm font-mono uppercase tracking-wider mb-2">Long-Tail Fans Activated</p>
+              <p className="text-purple-400 text-sm font-mono uppercase tracking-wider mb-2">Fans Paying for Access</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-purple-500 mb-4">1,205</h3>
-              <div className="text-gray-400 text-sm">Mid-tier fans converted to paying</div>
+              <div className="text-gray-400 text-sm">Mid-tier fans now engaged</div>
             </div>
           </motion.div>
 
@@ -124,9 +124,9 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-cyan-400 text-sm font-mono uppercase tracking-wider mb-2">AI Interactions</p>
+              <p className="text-cyan-400 text-sm font-mono uppercase tracking-wider mb-2">Fan Interactions</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-cyan-500 mb-4">45,000+</h3>
-              <div className="text-gray-400 text-sm">Handled by AI (she saved 60+ hours)</div>
+              <div className="text-gray-400 text-sm">Personal touch, zero effort</div>
             </div>
           </motion.div>
         </motion.div>
@@ -147,7 +147,7 @@ export default function SuccessStory() {
           />
           <div className="relative text-center">
             <p className="text-xl lg:text-2xl font-light text-white mb-4 leading-relaxed">
-              "OnlyMine let me monetize my fans without burning out. My mid-tier fans finally have a way to interact with me affordably, and I get paid while I sleep. It is literally a money printer."
+              "My fans kept asking for closer access but couldn't afford my top tier. OnlyMine created that middle ground. Now they're paying $5-$20 for unlocks, private chats, custom content. I barely lift a finger and the money just comes in. It's insane."
             </p>
             <p className="text-pink-400 font-mono font-bold">— Sakura, OnlyMine Creator</p>
           </div>

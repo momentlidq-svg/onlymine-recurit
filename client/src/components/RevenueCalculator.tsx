@@ -62,12 +62,12 @@ export default function RevenueCalculator() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            See Your{' '}
+            What Could You{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-              Earning Potential
+              Be Earning?
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">Based on your current follower count</p>
+          <p className="text-gray-400 text-lg">See your potential monthly revenue from mid-tier fans</p>
         </motion.div>
 
         {/* Calculator */}

@@ -1,6 +1,7 @@
 import HeroSection from '@/components/HeroSection';
 import ValueProposition from '@/components/ValueProposition';
 import SuccessStory from '@/components/SuccessStory';
+import FanInteraction from '@/components/FanInteraction';
 import RevenueCalculator from '@/components/RevenueCalculator';
 import HowItWorks from '@/components/HowItWorks';
 import FAQ from '@/components/FAQ';
@@ -21,6 +22,7 @@ export default function Home() {
         <HeroSection />
         <ValueProposition />
         <SuccessStory />
+        <FanInteraction />
         <RevenueCalculator />
         <HowItWorks />
         <FAQ />

@@ -21,23 +21,23 @@ const steps: Step[] = [
   {
     number: 1,
     icon: <Upload className="w-8 h-8" />,
-    title: 'Connect Your Fans',
-    description: 'Import your existing fan base or create a new channel',
-    details: ['Link your social accounts', 'Invite fans directly', 'Build your subscriber list'],
+    title: 'Set Up Your Channel',
+    description: 'Create your OnlyMine profile and connect your audience',
+    details: ['Upload your photos/content', 'Define your brand rules', 'Set your pricing tiers'],
   },
   {
     number: 2,
     icon: <Settings className="w-8 h-8" />,
-    title: 'Train Your AI',
-    description: 'Upload photos and define your personality so AI responds like you',
-    details: ['Your communication style', 'Favorite topics & interests', 'Tone and personality traits'],
+    title: 'Customize Your Experience',
+    description: 'Control how fans interact with you and what they can access',
+    details: ['Set content boundaries', 'Choose interaction types', 'Define what fans can ask'],
   },
   {
     number: 3,
     icon: <Share2 className="w-8 h-8" />,
-    title: 'Start Earning',
-    description: 'Your AI handles fan interactions 24/7. You earn passive income',
-    details: ['Fans pay for interactions', 'You earn 50% commission', 'Zero effort required'],
+    title: 'Go Live & Earn',
+    description: 'Share your link. Fans start paying. Money comes in.',
+    details: ['Share on your socials', 'Fans subscribe/unlock', 'Get paid weekly'],
   },
 ];
 
@@ -86,12 +86,12 @@ export default function HowItWorks() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            Get Started in{' '}
+            Launch in{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
               3 Steps
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">From zero to earning in less than 15 minutes</p>
+          <p className="text-gray-400 text-lg">Setup, customize, earn. That simple.</p>
         </motion.div>
 
         {/* Steps */}

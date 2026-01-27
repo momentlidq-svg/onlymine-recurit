@@ -74,18 +74,21 @@ export default function HeroSection() {
                 variants={itemVariants}
                 transition={{ duration: 0.6 }}
               >
-                Your Fans Want You.{' '}
+                Your Fans Want{' '}
                 <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-                  24/7.
+                  Closer.
                 </span>{' '}
-                Get Paid.
+                We Help You{' '}
+                <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
+                  Monetize It.
+                </span>
               </motion.h1>
 
               <motion.p
                 className="text-lg lg:text-xl text-gray-300 leading-relaxed font-light"
                 variants={itemVariants}
               >
-                Let your AI handle the 24/7 fan interactions. Activate your long-tail fans, build deeper relationships, and earn passive income while you focus on creating.
+                Turn fan connection into revenue. Your mid-tier fans are ready to pay for closer access. We handle the platform—you keep the earnings and control.
               </motion.p>
             </div>
 

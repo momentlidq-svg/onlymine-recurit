@@ -19,20 +19,20 @@ interface ValueCard {
 const valueCards: ValueCard[] = [
   {
     icon: <DollarSign className="w-8 h-8" />,
-    title: 'Activate Long-Tail Fans',
-    description: 'Convert your mid-tier fans into paying subscribers. Those who love you but cannot afford premium access now have an affordable way to interact.',
+    title: 'Unlock Mid-Tier Revenue',
+    description: 'Your fans want closer access but cannot afford top-tier. We create that middle ground. They pay, you earn.',
     gradient: 'from-pink-500 to-pink-600',
   },
   {
     icon: <Shield className="w-8 h-8" />,
-    title: 'Manage at Scale',
-    description: 'Your AI responds in your voice, your style, your personality. Fans feel connected to YOU, not a bot. You stay in control.',
+    title: 'You Stay in Control',
+    description: 'Your brand, your rules. Control what fans access, what they ask, what content is available. Complete brand safety.',
     gradient: 'from-purple-500 to-purple-600',
   },
   {
     icon: <Zap className="w-8 h-8" />,
-    title: 'Reclaim Your Time',
-    description: 'Stop spending hours replying to fans. AI handles the volume. You focus on content creation and building your brand.',
+    title: 'Fans Can Play',
+    description: 'Paid unlocks, private chats, custom requests. Fans engage deeper, spend more. Everyone gets what they want.',
     gradient: 'from-cyan-500 to-cyan-600',
   },
 ];
@@ -82,13 +82,13 @@ export default function ValueProposition() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            Why Top Creators Use{' '}
+            Why Creators{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-              OnlyMine
+              Choose OnlyMine
             </span>
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            The AI OnlyFans for creators who want to earn more without working more
+            Monetize the connection your fans already want
           </p>
         </motion.div>
 
