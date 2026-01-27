@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import KOLAvatarWall from './KOLAvatarWall';
+import LiveFeed from './LiveFeed';
 
 /**
  * HeroSection Component
@@ -126,34 +128,20 @@ export default function HeroSection() {
             </motion.div>
           </motion.div>
 
-          {/* Right side - Visual */}
+          {/* Right side - KOL Wall and Live Feed */}
           <motion.div
-            className="relative h-96 lg:h-full min-h-96"
-            variants={itemVariants}
+            className="relative hidden lg:flex flex-col justify-between space-y-8"
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <motion.img
-              src="/images/hero-ai-clone.png"
-              alt="AI Clone Interface"
-              className="w-full h-full object-cover rounded-lg neon-border"
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8 }}
-            />
-            {/* Glow effect overlay */}
-            <motion.div
-              className="absolute inset-0 rounded-lg pointer-events-none"
-              style={{
-                boxShadow: 'inset 0 0 40px rgba(236, 72, 153, 0.2)',
-              }}
-              animate={{
-                boxShadow: [
-                  'inset 0 0 40px rgba(236, 72, 153, 0.2)',
-                  'inset 0 0 60px rgba(236, 72, 153, 0.4)',
-                  'inset 0 0 40px rgba(236, 72, 153, 0.2)',
-                ],
-              }}
-              transition={{ duration: 3, repeat: Infinity }}
-            />
+            <div>
+              <KOLAvatarWall />
+            </div>
+            <div className="p-6 rounded-lg border border-pink-500/20 bg-card/40 backdrop-blur-sm">
+              <p className="text-sm font-mono text-gray-400 mb-4">Live Activity</p>
+              <LiveFeed />
+            </div>
           </motion.div>
         </motion.div>
       </div>
