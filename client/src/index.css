@@ -43,76 +43,74 @@
 }
 
 :root {
-  /* Cyberpunk Theme - Dark Mode */
-  --primary: #ec4899;
-  --primary-foreground: #ffffff;
-  --sidebar-primary: #ec4899;
-  --sidebar-primary-foreground: #ffffff;
-  --chart-1: #ec4899;
-  --chart-2: #a855f7;
-  --chart-3: #06b6d4;
-  --chart-4: #ec4899;
-  --chart-5: #a855f7;
-  --radius: 0.5rem;
-  --background: #0a0a0a;
-  --foreground: #ffffff;
-  --card: #1a1a2e;
-  --card-foreground: #ffffff;
-  --popover: #1a1a2e;
-  --popover-foreground: #ffffff;
-  --secondary: #a855f7;
-  --secondary-foreground: #ffffff;
-  --muted: #404060;
-  --muted-foreground: #b0b0d0;
-  --accent: #ec4899;
-  --accent-foreground: #0a0a0a;
-  --destructive: #ff6b6b;
-  --destructive-foreground: #ffffff;
-  --border: #404060;
-  --input: #1a1a2e;
-  --ring: #ec4899;
-  --sidebar: #0a0a0a;
-  --sidebar-foreground: #ffffff;
-  --sidebar-accent: #ec4899;
-  --sidebar-accent-foreground: #0a0a0a;
-  --sidebar-border: #404060;
-  --sidebar-ring: #ec4899;
+  --primary: var(--color-blue-700);
+  --primary-foreground: var(--color-blue-50);
+  --sidebar-primary: var(--color-blue-600);
+  --sidebar-primary-foreground: var(--color-blue-50);
+  --chart-1: var(--color-blue-300);
+  --chart-2: var(--color-blue-500);
+  --chart-3: var(--color-blue-600);
+  --chart-4: var(--color-blue-700);
+  --chart-5: var(--color-blue-800);
+  --radius: 0.65rem;
+  --background: oklch(0.05 0 0);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.12 0.01 280);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.12 0.01 280);
+  --popover-foreground: oklch(0.95 0 0);
+  --secondary: oklch(0.15 0.02 280);
+  --secondary-foreground: oklch(0.9 0 0);
+  --muted: oklch(0.2 0.01 280);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: oklch(0.98 0.001 286.375);
+  --accent-foreground: oklch(0.141 0.005 285.823);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.2 0.01 280);
+  --input: oklch(0.15 0.01 280);
+  --ring: oklch(0.623 0.214 259.815);
+  --sidebar: oklch(0.1 0 0);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.2 0.01 280);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.2 0.01 280);
+  --sidebar-ring: oklch(0.623 0.214 259.815);
 }
 
 .dark {
-  /* Cyberpunk Dark Theme (always active) */
-  --primary: #ec4899;
-  --primary-foreground: #ffffff;
-  --sidebar-primary: #ec4899;
-  --sidebar-primary-foreground: #ffffff;
-  --background: #0a0a0a;
-  --foreground: #ffffff;
-  --card: #1a1a2e;
-  --card-foreground: #ffffff;
-  --popover: #1a1a2e;
-  --popover-foreground: #ffffff;
-  --secondary: #a855f7;
-  --secondary-foreground: #ffffff;
-  --muted: #404060;
-  --muted-foreground: #b0b0d0;
-  --accent: #ec4899;
-  --accent-foreground: #0a0a0a;
-  --destructive: #ff6b6b;
-  --destructive-foreground: #ffffff;
-  --border: #404060;
-  --input: #1a1a2e;
-  --ring: #ec4899;
-  --chart-1: #ec4899;
-  --chart-2: #a855f7;
-  --chart-3: #06b6d4;
-  --chart-4: #ec4899;
-  --chart-5: #a855f7;
-  --sidebar: #0a0a0a;
-  --sidebar-foreground: #ffffff;
-  --sidebar-accent: #ec4899;
-  --sidebar-accent-foreground: #0a0a0a;
-  --sidebar-border: #404060;
-  --sidebar-ring: #ec4899;
+  --primary: var(--color-blue-700);
+  --primary-foreground: var(--color-blue-50);
+  --sidebar-primary: var(--color-blue-500);
+  --sidebar-primary-foreground: var(--color-blue-50);
+  --background: oklch(0.05 0 0);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.12 0.01 280);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.12 0.01 280);
+  --popover-foreground: oklch(0.95 0 0);
+  --secondary: oklch(0.15 0.02 280);
+  --secondary-foreground: oklch(0.9 0 0);
+  --muted: oklch(0.2 0.01 280);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: oklch(0.98 0.001 286.375);
+  --accent-foreground: oklch(0.141 0.005 285.823);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.2 0.01 280);
+  --input: oklch(0.15 0.01 280);
+  --ring: oklch(0.488 0.243 264.376);
+  --chart-1: var(--color-blue-300);
+  --chart-2: var(--color-blue-500);
+  --chart-3: var(--color-blue-600);
+  --chart-4: var(--color-blue-700);
+  --chart-5: var(--color-blue-800);
+  --sidebar: oklch(0.1 0 0);
+  --sidebar-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.2 0.01 280);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.2 0.01 280);
+  --sidebar-ring: oklch(0.488 0.243 264.376);
 }
 
 @layer base {
@@ -121,15 +119,6 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Inter', sans-serif;
-  }
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Space Mono', monospace;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-  }
-  .font-mono {
-    font-family: 'Courier Prime', monospace;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -145,24 +134,11 @@
 }
 
 @layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
+    padding-left: 1rem;
     padding-right: 1rem;
   }
 
@@ -171,63 +147,94 @@
     min-width: 0;
   }
 
-  .neon-border {
-    border: 1px solid rgba(236, 72, 153, 0.3);
-    box-shadow: inset 0 0 10px rgba(236, 72, 153, 0.1);
-  }
-  
-  .neon-border-purple {
-    border: 1px solid rgba(168, 85, 247, 0.3);
-    box-shadow: inset 0 0 10px rgba(168, 85, 247, 0.1);
-  }
-  
-  .grid-bg {
-    background-image: 
-      linear-gradient(rgba(236, 72, 153, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(236, 72, 153, 0.03) 1px, transparent 1px);
-    background-size: 50px 50px;
-  }
-
   @media (min-width: 640px) {
     .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
+      padding-left: 1.5rem;
       padding-right: 1.5rem;
     }
   }
 
   @media (min-width: 1024px) {
     .container {
-      padding-left: 2rem; /* 32px - desktop padding */
+      padding-left: 2rem;
       padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
+      max-width: 1280px;
     }
   }
-}
 
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
+  /* Cyberpunk Typography */
+  .font-display {
+    @apply font-mono font-bold tracking-wider;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-@keyframes glowPulse {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(236, 72, 153, 0.5), 0 0 40px rgba(236, 72, 153, 0.3);
+  .font-body {
+    @apply font-sans;
   }
-  50% {
-    box-shadow: 0 0 30px rgba(236, 72, 153, 0.7), 0 0 60px rgba(236, 72, 153, 0.5);
+
+  /* Glow Effects */
+  .glow-pink {
+    @apply shadow-[0_0_20px_rgba(236,72,153,0.6)];
   }
-}
 
-.fade-in-up {
-  animation: fadeInUp 0.6s ease-out forwards;
-}
+  .glow-purple {
+    @apply shadow-[0_0_20px_rgba(168,85,247,0.6)];
+  }
 
-.glow-pulse {
-  animation: glowPulse 2s ease-in-out infinite;
+  /* Marquee Animation */
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 40s linear infinite;
+  }
+
+  /* Avatar Glow Animation */
+  @keyframes avatar-glow {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.7);
+    }
+    50% {
+      box-shadow: 0 0 0 10px rgba(236, 72, 153, 0);
+    }
+  }
+
+  .animate-avatar-glow {
+    animation: avatar-glow 2s infinite;
+  }
+
+  /* Fade in on scroll */
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.6s ease-out;
+  }
+
+  /* Pulse effect */
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
 }
