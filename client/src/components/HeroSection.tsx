@@ -74,18 +74,18 @@ export default function HeroSection() {
                 variants={itemVariants}
                 transition={{ duration: 0.6 }}
               >
-                Clone Yourself.{' '}
+                Your Fans Want You.{' '}
                 <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-                  Monetize Your Intimacy.
+                  24/7.
                 </span>{' '}
-                24/7.
+                Get Paid.
               </motion.h1>
 
               <motion.p
                 className="text-lg lg:text-xl text-gray-300 leading-relaxed font-light"
                 variants={itemVariants}
               >
-                Turn your persona into an always-online AI companion that chats, flirts, and earns money for you while you sleep.
+                Let your AI handle the 24/7 fan interactions. Activate your long-tail fans, build deeper relationships, and earn passive income while you focus on creating.
               </motion.p>
             </div>
 
@@ -102,7 +102,7 @@ export default function HeroSection() {
                   active:scale-95
                   flex items-center gap-2"
               >
-                Create My AI Twin (Beta Access)
+                Start Earning (Beta Access)
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
             </motion.div>

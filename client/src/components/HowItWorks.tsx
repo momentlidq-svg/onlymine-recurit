@@ -21,23 +21,23 @@ const steps: Step[] = [
   {
     number: 1,
     icon: <Upload className="w-8 h-8" />,
-    title: 'Upload Your Essence',
-    description: 'Share 10-20 personality photos that capture your vibe',
-    details: ['High-quality selfies', 'Various angles & expressions', 'Natural lighting preferred'],
+    title: 'Connect Your Fans',
+    description: 'Import your existing fan base or create a new channel',
+    details: ['Link your social accounts', 'Invite fans directly', 'Build your subscriber list'],
   },
   {
     number: 2,
     icon: <Settings className="w-8 h-8" />,
-    title: 'Define Your AI',
-    description: 'Tell us about your personality, interests, and secrets',
-    details: ['Your communication style', 'Favorite topics & hobbies', 'Unique quirks & catchphrases'],
+    title: 'Train Your AI',
+    description: 'Upload photos and define your personality so AI responds like you',
+    details: ['Your communication style', 'Favorite topics & interests', 'Tone and personality traits'],
   },
   {
     number: 3,
     icon: <Share2 className="w-8 h-8" />,
-    title: 'Launch & Monetize',
-    description: 'Get your exclusive link and start earning immediately',
-    details: ['Share on social media', 'Earn 50% commission', 'Watch earnings grow'],
+    title: 'Start Earning',
+    description: 'Your AI handles fan interactions 24/7. You earn passive income',
+    details: ['Fans pay for interactions', 'You earn 50% commission', 'Zero effort required'],
   },
 ];
 
@@ -86,12 +86,12 @@ export default function HowItWorks() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            How It{' '}
+            Get Started in{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-              Works
+              3 Steps
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">Get your AI clone live in 3 simple steps</p>
+          <p className="text-gray-400 text-lg">From zero to earning in less than 15 minutes</p>
         </motion.div>
 
         {/* Steps */}
@@ -202,10 +202,10 @@ export default function HowItWorks() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <p className="text-gray-300 mb-2">
-            <span className="text-cyan-400 font-mono font-bold">⏱️ Takes just 15 minutes</span> to set up your AI clone
+            <span className="text-cyan-400 font-mono font-bold">First earnings</span> typically within 24 hours
           </p>
           <p className="text-sm text-gray-400">
-            Most creators see their first earnings within 24 hours of launch
+            Your long-tail fans are ready to pay. OnlyMine just connects you.
           </p>
         </motion.div>
       </div>

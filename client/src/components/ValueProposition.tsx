@@ -19,20 +19,20 @@ interface ValueCard {
 const valueCards: ValueCard[] = [
   {
     icon: <DollarSign className="w-8 h-8" />,
-    title: 'Passive Income',
-    description: 'Earn 50% commission on every chat & unlock. Your AI works 24/7 while you focus on what matters.',
+    title: 'Activate Long-Tail Fans',
+    description: 'Convert your mid-tier fans into paying subscribers. Those who love you but cannot afford premium access now have an affordable way to interact.',
     gradient: 'from-pink-500 to-pink-600',
   },
   {
     icon: <Shield className="w-8 h-8" />,
-    title: 'IP Protection',
-    description: 'Your photos are safe; AI handles the interaction. You retain full ownership and control.',
+    title: 'Manage at Scale',
+    description: 'Your AI responds in your voice, your style, your personality. Fans feel connected to YOU, not a bot. You stay in control.',
     gradient: 'from-purple-500 to-purple-600',
   },
   {
     icon: <Zap className="w-8 h-8" />,
-    title: 'Zero Effort',
-    description: 'We train the model. You just share the link. Launch in minutes, not months.',
+    title: 'Reclaim Your Time',
+    description: 'Stop spending hours replying to fans. AI handles the volume. You focus on content creation and building your brand.',
     gradient: 'from-cyan-500 to-cyan-600',
   },
 ];
@@ -82,13 +82,13 @@ export default function ValueProposition() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            Why Creators Choose{' '}
+            Why Top Creators Use{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
               OnlyMine
             </span>
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Everything you need to monetize your persona without the hustle
+            The AI OnlyFans for creators who want to earn more without working more
           </p>
         </motion.div>
 

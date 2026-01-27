@@ -54,12 +54,12 @@ export default function SuccessStory() {
           viewport={{ once: true, margin: '-100px' }}
         >
           <h2 className="text-3xl lg:text-5xl font-bold font-mono text-white mb-4">
-            See what Sakura achieved in{' '}
+            How Sakura Activated Her{' '}
             <span className="bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-              30 days
+              Long-Tail Fans
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">Real results from our beta creators</p>
+          <p className="text-gray-400 text-lg">From zero engagement to $3,240/month in 30 days</p>
         </motion.div>
 
         {/* Dashboard */}
@@ -83,7 +83,7 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-pink-400 text-sm font-mono uppercase tracking-wider mb-2">Monthly Earnings</p>
+              <p className="text-pink-400 text-sm font-mono uppercase tracking-wider mb-2">New Monthly Revenue</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-pink-500 mb-4">$3,240</h3>
               <div className="flex items-center gap-2 text-green-400 text-sm">
                 <TrendingUp className="w-4 h-4" />
@@ -105,9 +105,9 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-purple-400 text-sm font-mono uppercase tracking-wider mb-2">Active Fans</p>
+              <p className="text-purple-400 text-sm font-mono uppercase tracking-wider mb-2">Long-Tail Fans Activated</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-purple-500 mb-4">1,205</h3>
-              <div className="text-gray-400 text-sm">Engaged subscribers</div>
+              <div className="text-gray-400 text-sm">Mid-tier fans converted to paying</div>
             </div>
           </motion.div>
 
@@ -124,9 +124,9 @@ export default function SuccessStory() {
               }}
             />
             <div className="relative">
-              <p className="text-cyan-400 text-sm font-mono uppercase tracking-wider mb-2">Messages Sent</p>
+              <p className="text-cyan-400 text-sm font-mono uppercase tracking-wider mb-2">AI Interactions</p>
               <h3 className="text-4xl lg:text-5xl font-bold font-mono text-cyan-500 mb-4">45,000+</h3>
-              <div className="text-gray-400 text-sm">Conversations handled</div>
+              <div className="text-gray-400 text-sm">Handled by AI (she saved 60+ hours)</div>
             </div>
           </motion.div>
         </motion.div>
@@ -147,9 +147,9 @@ export default function SuccessStory() {
           />
           <div className="relative text-center">
             <p className="text-xl lg:text-2xl font-light text-white mb-4 leading-relaxed">
-              "I finally have time for myself while my AI keeps my fans happy. It's like having a personal assistant that never sleeps."
+              "OnlyMine let me monetize my fans without burning out. My mid-tier fans finally have a way to interact with me affordably, and I get paid while I sleep. It is literally a money printer."
             </p>
-            <p className="text-pink-400 font-mono font-bold">— Sakura, AI Clone Creator</p>
+            <p className="text-pink-400 font-mono font-bold">— Sakura, OnlyMine Creator</p>
           </div>
         </motion.div>
       </div>
