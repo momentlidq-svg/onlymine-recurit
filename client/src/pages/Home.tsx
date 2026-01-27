@@ -1,4 +1,5 @@
 import HeroSection from '@/components/HeroSection';
+import MarqueeScroll from '@/components/MarqueeScroll';
 import ValueProposition from '@/components/ValueProposition';
 import SuccessStory from '@/components/SuccessStory';
 import FanInteraction from '@/components/FanInteraction';
@@ -21,6 +22,7 @@ export default function Home() {
     <div className="min-h-screen flex flex-col bg-background">
       <main className="flex-1">
         <HeroSection />
+        <MarqueeScroll />
         <ValueProposition />
         <SuccessStory />
         <FanInteraction />

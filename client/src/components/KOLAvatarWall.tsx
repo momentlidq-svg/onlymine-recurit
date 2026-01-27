@@ -2,23 +2,23 @@ import { motion } from 'framer-motion';
 
 interface KOL {
   id: number;
-  initials: string;
-  color: string;
+  name: string;
+  avatar: string; // Path to avatar image
 }
 
 const kols: KOL[] = [
-  { id: 1, initials: 'LO', color: 'from-pink-500 to-rose-500' },
-  { id: 2, initials: 'KI', color: 'from-purple-500 to-pink-500' },
-  { id: 3, initials: 'SX', color: 'from-cyan-500 to-blue-500' },
-  { id: 4, initials: 'MI', color: 'from-yellow-500 to-orange-500' },
-  { id: 5, initials: 'JK', color: 'from-green-500 to-cyan-500' },
-  { id: 6, initials: 'ER', color: 'from-red-500 to-pink-500' },
-  { id: 7, initials: 'VL', color: 'from-indigo-500 to-purple-500' },
-  { id: 8, initials: 'SK', color: 'from-pink-500 to-purple-500' },
-  { id: 9, initials: 'NB', color: 'from-blue-500 to-cyan-500' },
-  { id: 10, initials: 'AM', color: 'from-orange-500 to-yellow-500' },
-  { id: 11, initials: 'TC', color: 'from-purple-500 to-pink-500' },
-  { id: 12, initials: 'ZW', color: 'from-cyan-500 to-green-500' },
+  { id: 1, name: 'Luna', avatar: '/images/avatars/luna.jpg' },
+  { id: 2, name: 'Kiko', avatar: '/images/avatars/kiko.jpg' },
+  { id: 3, name: 'Sofia', avatar: '/images/avatars/sofia.jpg' },
+  { id: 4, name: 'Mia', avatar: '/images/avatars/mia.jpg' },
+  { id: 5, name: 'Jessica', avatar: '/images/avatars/jessica.jpg' },
+  { id: 6, name: 'Emma', avatar: '/images/avatars/emma.jpg' },
+  { id: 7, name: 'Victoria', avatar: '/images/avatars/victoria.jpg' },
+  { id: 8, name: 'Sakura', avatar: '/images/avatars/sakura.jpg' },
+  { id: 9, name: 'Nina', avatar: '/images/avatars/nina.jpg' },
+  { id: 10, name: 'Amy', avatar: '/images/avatars/amy.jpg' },
+  { id: 11, name: 'Tina', avatar: '/images/avatars/tina.jpg' },
+  { id: 12, name: 'Zoe', avatar: '/images/avatars/zoe.jpg' },
 ];
 
 export default function KOLAvatarWall() {
@@ -59,10 +59,32 @@ export default function KOLAvatarWall() {
             key={kol.id}
             variants={itemVariants}
             whileHover={{ scale: 1.1 }}
-            className={`w-12 h-12 rounded-full bg-gradient-to-br ${kol.color} flex items-center justify-center border border-white/20 cursor-pointer transition-all hover:border-white/50`}
-            title={`Creator ${kol.id}`}
+            className="relative group"
           >
-            <span className="text-xs font-bold text-white">{kol.initials}</span>
+            <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-pink-500/50 cursor-pointer transition-all hover:border-pink-500 hover:shadow-[0_0_15px_rgba(236,72,153,0.6)]">
+              <img
+                src={kol.avatar}
+                alt={kol.name}
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  // Fallback to gradient if image fails to load
+                  const target = e.target as HTMLImageElement;
+                  target.style.display = 'none';
+                  target.parentElement!.style.background = 'linear-gradient(135deg, #ec4899, #a855f7)';
+                  target.parentElement!.style.display = 'flex';
+                  target.parentElement!.style.alignItems = 'center';
+                  target.parentElement!.style.justifyContent = 'center';
+                  const span = document.createElement('span');
+                  span.textContent = kol.name.charAt(0).toUpperCase();
+                  span.className = 'text-xs font-bold text-white';
+                  target.parentElement!.appendChild(span);
+                }}
+              />
+            </div>
+            {/* Tooltip */}
+            <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 px-2 py-1 bg-gray-900 text-white text-xs rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+              {kol.name}
+            </div>
           </motion.div>
         ))}
       </motion.div>
