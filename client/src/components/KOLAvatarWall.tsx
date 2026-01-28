@@ -15,11 +15,11 @@ const kols: KOL[] = [
   { id: 5, name: 'Jessica', avatar: '/images/avatars/jessica.jpg' },
   { id: 6, name: 'Emma', avatar: '/images/avatars/emma.jpg' },
   { id: 7, name: 'Victoria', avatar: '/images/avatars/victoria.jpg', isActive: true },
-  { id: 8, name: 'Sakura', avatar: '/images/avatars/sakura.jpg' },
-  { id: 9, name: 'Nina', avatar: '/images/avatars/nina.jpg' },
-  { id: 10, name: 'Amy', avatar: '/images/avatars/amy.jpg', isActive: true },
-  { id: 11, name: 'Tina', avatar: '/images/avatars/tina.jpg' },
-  { id: 12, name: 'Zoe', avatar: '/images/avatars/zoe.jpg', isActive: true },
+  { id: 8, name: 'Sherry', avatar: '/images/avatars/sherry.jpg', isActive: true },
+  { id: 9, name: 'Sakura', avatar: '/images/avatars/sakura.jpg' },
+  { id: 10, name: 'Nina', avatar: '/images/avatars/nina.jpg', isActive: true },
+  { id: 11, name: 'Amy', avatar: '/images/avatars/amy.jpg' },
+  { id: 12, name: 'Tina', avatar: '/images/avatars/tina.jpg', isActive: true },
 ];
 
 const pulseVariants = {
