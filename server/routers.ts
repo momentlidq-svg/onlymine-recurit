@@ -1,9 +1,10 @@
 import { COOKIE_NAME } from "@shared/const";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
-import { publicProcedure, router } from "./_core/trpc";
+import { publicProcedure, router, protectedProcedure } from "./_core/trpc";
 import { z } from "zod";
 import { createKOL, getActiveKOLs, getKOLById, submitKOLApplication, getPendingKOLApplications, updateKOLApplicationStatus, saveKOLValuation } from "./kol";
+import { getTodayAnalytics, getLast30DaysAnalytics, calculateDailyAnalytics, getTodayPageViews } from "./analytics";
 
 export const appRouter = router({
   system: systemRouter,
@@ -71,6 +72,56 @@ export const appRouter = router({
           ltv: input.ltv,
           potentialMonthlyEarnings,
         };
+      }),
+  }),
+
+  admin: router({
+    // Get all KOL applications
+    getApplications: protectedProcedure.query(async ({ ctx }) => {
+      if (ctx.user?.role !== "admin") {
+        throw new Error("Unauthorized");
+      }
+      return await getPendingKOLApplications();
+    }),
+
+    // Update application status
+    updateApplicationStatus: protectedProcedure
+      .input(
+        z.object({
+          id: z.number(),
+          status: z.enum(["pending", "approved", "rejected"]),
+        })
+      )
+      .mutation(async ({ input, ctx }) => {
+        if (ctx.user?.role !== "admin") {
+          throw new Error("Unauthorized");
+        }
+        await updateKOLApplicationStatus(input.id, input.status);
+        return { success: true };
+      }),
+
+    // Get analytics
+    getTodayAnalytics: protectedProcedure.query(async ({ ctx }) => {
+      if (ctx.user?.role !== "admin") {
+        throw new Error("Unauthorized");
+      }
+      return await getTodayAnalytics();
+    }),
+
+    getLast30DaysAnalytics: protectedProcedure.query(async ({ ctx }) => {
+      if (ctx.user?.role !== "admin") {
+        throw new Error("Unauthorized");
+      }
+      return await getLast30DaysAnalytics();
+    }),
+
+    calculateDailyAnalytics: protectedProcedure
+      .input(z.object({ date: z.string() }))
+      .mutation(async ({ input, ctx }) => {
+        if (ctx.user?.role !== "admin") {
+          throw new Error("Unauthorized");
+        }
+        return await calculateDailyAnalytics(input.date);
       }),
   }),
 });

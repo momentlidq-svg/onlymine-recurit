@@ -15,6 +15,13 @@
       "when": 1769583645636,
       "tag": "0001_marvelous_ser_duncan",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769586198911,
+      "tag": "0002_clumsy_energizer",
+      "breakpoints": true
     }
   ]
 }

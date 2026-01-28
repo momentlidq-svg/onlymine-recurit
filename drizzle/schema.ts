@@ -83,3 +83,48 @@ export const kolValuations = mysqlTable("kolValuations", {
 
 export type KOLValuation = typeof kolValuations.$inferSelect;
 export type InsertKOLValuation = typeof kolValuations.$inferInsert;
+
+
+/**
+ * Page Views tracking for analytics
+ * Records each page visit with metadata
+ */
+export const pageViews = mysqlTable("pageViews", {
+  id: int("id").autoincrement().primaryKey(),
+  sessionId: varchar("sessionId", { length: 64 }).notNull(),
+  userId: int("userId"),
+  page: varchar("page", { length: 255 }).notNull(),
+  referrer: varchar("referrer", { length: 512 }),
+  userAgent: text("userAgent"),
+  country: varchar("country", { length: 100 }),
+  region: varchar("region", { length: 100 }),
+  city: varchar("city", { length: 100 }),
+  deviceType: varchar("deviceType", { length: 50 }), // desktop, mobile, tablet
+  browser: varchar("browser", { length: 100 }),
+  os: varchar("os", { length: 100 }),
+  timestamp: timestamp("timestamp").defaultNow().notNull(),
+});
+
+export type PageView = typeof pageViews.$inferSelect;
+export type InsertPageView = typeof pageViews.$inferInsert;
+
+/**
+ * Analytics summary data
+ * Aggregated statistics for dashboard display
+ */
+export const analytics = mysqlTable("analytics", {
+  id: int("id").autoincrement().primaryKey(),
+  date: varchar("date", { length: 10 }).notNull(), // YYYY-MM-DD
+  totalPV: int("totalPV").default(0),
+  totalUV: int("totalUV").default(0),
+  uniqueUsers: int("uniqueUsers").default(0),
+  topPages: text("topPages"), // JSON array
+  topReferrers: text("topReferrers"), // JSON array
+  deviceBreakdown: text("deviceBreakdown"), // JSON object
+  geoBreakdown: text("geoBreakdown"), // JSON object
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+});
+
+export type Analytics = typeof analytics.$inferSelect;
+export type InsertAnalytics = typeof analytics.$inferInsert;
