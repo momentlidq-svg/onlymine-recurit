@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769583597846,
+      "tag": "0000_wooden_wrecking_crew",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769583645636,
+      "tag": "0001_marvelous_ser_duncan",
+      "breakpoints": true
+    }
+  ]
+}
