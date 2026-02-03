@@ -1,10 +1,11 @@
-import { COOKIE_NAME } from "@shared/const";
+import { COOKIE_NAME, ADMIN_COOKIE_NAME, ONE_YEAR_MS } from "@shared/const";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
 import { publicProcedure, router, protectedProcedure } from "./_core/trpc";
 import { z } from "zod";
 import { createKOL, getActiveKOLs, getKOLById, submitKOLApplication, getPendingKOLApplications, updateKOLApplicationStatus, saveKOLValuation } from "./kol";
 import { getTodayAnalytics, getLast30DaysAnalytics, calculateDailyAnalytics, getTodayPageViews } from "./analytics";
+import { authenticateAdmin } from "./admin-auth";
 
 export const appRouter = router({
   system: systemRouter,
@@ -16,6 +17,48 @@ export const appRouter = router({
       return {
         success: true,
       } as const;
+    }),
+  }),
+
+  adminAuth: router({
+    login: publicProcedure
+      .input(
+        z.object({
+          username: z.string(),
+          password: z.string(),
+        })
+      )
+      .mutation(async ({ input, ctx }) => {
+        const admin = await authenticateAdmin(input.username, input.password);
+        if (!admin) {
+          throw new Error("Invalid username or password");
+        }
+
+        const cookieOptions = getSessionCookieOptions(ctx.req);
+        ctx.res.cookie(ADMIN_COOKIE_NAME, admin.id.toString(), {
+          ...cookieOptions,
+          maxAge: ONE_YEAR_MS,
+          httpOnly: true,
+          secure: true,
+          sameSite: "lax",
+        });
+
+        return {
+          success: true,
+          adminId: admin.id,
+          username: admin.username,
+        };
+      }),
+
+    logout: publicProcedure.mutation(({ ctx }) => {
+      const cookieOptions = getSessionCookieOptions(ctx.req);
+      ctx.res.clearCookie(ADMIN_COOKIE_NAME, { ...cookieOptions, maxAge: -1 });
+      return { success: true };
+    }),
+
+    checkSession: publicProcedure.query(({ ctx }) => {
+      const adminId = ctx.req.cookies[ADMIN_COOKIE_NAME];
+      return { isLoggedIn: !!adminId, adminId };
     }),
   }),
 
